@@ -1,0 +1,6 @@
+{
+  "name": "WUWER.pl — Karta Cennika Usług Serwisowych",
+  "description": "Edytowalny formularz karty cennika usług serwisowych WUWER.pl z podglądem A4 do druku PDF, eksportem do Word (.docx) oraz zapisem i odczytem JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
